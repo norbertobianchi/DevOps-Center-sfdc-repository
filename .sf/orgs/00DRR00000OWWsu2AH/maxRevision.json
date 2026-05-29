@@ -1,5 +1,24 @@
 {
     "fileVersion": 0,
-    "serverMaxRevisionCounter": 0,
-    "sourceMembers": {}
+    "serverMaxRevisionCounter": 15,
+    "sourceMembers": {
+        "NamedCredential__ALMDevOpsCenterHub": {
+            "memberType": "NamedCredential",
+            "serverRevisionCounter": 13,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "ExternalCredential__ALMDevOpsCenterHub": {
+            "memberType": "ExternalCredential",
+            "serverRevisionCounter": 5,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        },
+        "PermissionSet__AccessDevOpsCenterNamedCredentials": {
+            "memberType": "PermissionSet",
+            "serverRevisionCounter": 15,
+            "lastRetrievedFromServer": null,
+            "isNameObsolete": false
+        }
+    }
 }
